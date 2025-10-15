@@ -1,5 +1,18 @@
 # turbo-example
 
+## Enabling Corepack and Yarn v4
+
+This project uses Yarn v4, managed by Corepack (included with Node.js 16.10+). If you haven't already, enable Corepack and activate Yarn v4:
+
+```sh
+corepack enable
+yarn set version stable
+```
+
+If you see warnings about Corepack, you may need to restart your terminal or use `npx yarn` or `corepack yarn` instead of just `yarn` (I've used the latter in the examples below).
+
+---
+
 ## How to Get Started
 
 This monorepo contains three Next.js apps managed with Yarn v4 workspaces and Turborepo:
