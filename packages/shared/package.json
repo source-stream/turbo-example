@@ -1,6 +1,6 @@
 {
   "name": "shared",
   "private": true,
-  "main": "./RemoteHtml.tsx",
+  "main": "ServerSide.tsx",
   "types": "./RemoteHtml.tsx"
 }

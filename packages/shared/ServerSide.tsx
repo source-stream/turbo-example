@@ -1,11 +1,12 @@
 import React from "react";
 
-interface RemoteHtmlProps {
+interface ServerSidelProps {
   url: string;
 }
 
-export async function RemoteHtml({ url }: RemoteHtmlProps) {
+export async function ServerSide({ url }: ServerSidelProps) {
   try {
+    // This cache: "no-store" ensures we always fetch fresh data. We might want to adjust this based on use case.
     const res = await fetch(url, { cache: "no-store" });
     if (!res.ok) {
       return <div style={{ color: "red" }}>Error: Failed to fetch: {res.status}</div>;

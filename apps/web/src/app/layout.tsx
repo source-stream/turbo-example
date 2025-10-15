@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { RemoteHtml } from "shared/RemoteHtml";
+import { ServerSide } from "../../../../packages/shared/ServerSide";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -26,11 +26,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
-        {/* Header microfrontend */}
-        <RemoteHtml url="http://localhost:3002/api/header" />
+        <ServerSide url="http://localhost:3002/api/header" />
         {children}
-        {/* Footer microfrontend */}
-        <RemoteHtml url="http://localhost:3001/api/footer" />
+        <ServerSide url="http://localhost:3001/api/footer" />
       </body>
     </html>
   );
